@@ -1,6 +1,6 @@
 # Prompt: Fresh read-only diff review
 
-Commit or stage all intended files so new untracked files are visible, then launch a fresh read-only reviewer (a fresh subagent or a separate CLI such as `codex exec` or `claude -p`) with zero prior conversation context. Pass only `git diff <default-branch>...HEAD` (plus `git status --short` and `git diff` if anything remains uncommitted), the repository's `AGENTS.md` and `principles.md` (if present), and the prompt below.
+Commit all intended files first so new untracked files are visible, then launch a fresh read-only reviewer (a fresh subagent or a separate CLI such as `codex exec` or `claude -p`) with zero prior conversation context. Pass only `git diff <default-branch>...HEAD` (and if anything remains uncommitted, also `git status --short`, `git diff --cached`, and `git diff`), the repository's `AGENTS.md` and `principles.md` (if present), and the prompt below.
 
 ```text
 You are an adversarial, strictly read-only code reviewer auditing the current branch diff against `<default-branch>` plus any uncommitted working-tree changes.

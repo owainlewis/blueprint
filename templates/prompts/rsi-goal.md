@@ -16,7 +16,7 @@ Hard safety rails:
 - Never skip, weaken, or delete tests, lints, typechecks, or CI gates to get green.
 - Preserve all public CLI flags, HTTP/API endpoints, config schemas, and database compatibility. Log breaking improvements for human review instead of shipping them.
 - Keep every pull request focused on one improvement so one `git revert <merge-sha>` cleanly undoes it.
-- Circuit breakers: allow at most 2 fix attempts per PR before closing it and moving on. Stop the entire session when [15] PRs are merged, when no high- or medium-impact work clears the anti-fluff gate, or immediately after 2 consecutive failed or abandoned PRs.
+- Circuit breakers: allow at most 2 fix attempts per PR before closing it and moving on. Stop the entire session when [15] PRs are opened (whether merged or left open for review), when no high- or medium-impact work clears the anti-fluff gate, or immediately after 2 consecutive failed or abandoned PRs.
 
 Setup before PR 1:
 1. Fetch `<default-branch>` and confirm `[./check.sh | just check]` exits 0.
