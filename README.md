@@ -136,6 +136,10 @@ invoke `/codex-issue-coordinator` by name.
 
 ## Guides
 
+- [The modern agentic coding workflow](guides/modern-agentic-workflow.md): pair `./check.sh`, `WORKFLOW.md`, and fresh read-only review with opt-in decision skills.
+- [Goal-driven recursive self-improvement loops](guides/rsi-goal-loops.md): run bounded autonomous improvement loops using `principles.md` and circuit breakers.
+- [Machinist 15-PR case study](guides/machinist-15-pr-case-study.md): verified metrics and real edge cases from a production autonomous run.
+- [Workflow and RSI templates](templates/README.md): copy-paste starter configs, check scripts, PR template, and prompts.
 - [Verification](guides/verification.md): set up testing and review for any repository.
 - [Choosing a skill](guides/choosing-a-skill.md): where each skill starts and stops.
 - [Workflows](guides/workflows.md): small fixes, larger features, existing systems, and issue batches.
